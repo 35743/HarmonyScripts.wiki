@@ -1,6 +1,15 @@
 I learned a ton about scripting simply by customising [Mathieu Chaptel's amazing Pie Menus](https://github.com/mchaptel/TBScripts/tree/master/PieMenu) for my own use. I've always loved radial menus and the sheer efficiency of gesture-based actions and tool selections. When I saw what Mathieu had done, I wanted to immediately incorporate them into my Harmony workflow. Now, since customising them to suit my own needs, I can barely work without them and so offer them here.
 
-![AP Pie Menus](https://i.imgur.com/Ha6B7uz.gif)![5 originals](https://i.imgur.com/4syX8ru.jpg)
+## What is it?
+The Pie Menu is basically a circular toolbar with tools arranged on the outer edge.
+![Timeline Pie](https://i.imgur.com/CRJ44gf.gif)
+![5 originals](https://i.imgur.com/4syX8ru.jpg)
+
+To use it, you press a key and the menu appears under your cursor. You can then simply click one of the tools to select it.
+
+As you start using radial menus, you'll soon find that you don't even need to click the tools; just swipe your cursor over the tool you want. The menu will disappear leaving you with the tool you swiped. In no time at all, you're swishing and swiping tools and actions (and even your own scripts), hitting new heights of speed and productivity. 
+
+Anyone who's used radial menus in any program knows just how much this swiping/gesture-based selection eclipses the traditional method of clicking toolbars and menus for every single operation. It's kind of like hunt-and-peck typing vs court-reporting stenography. The speed gains alone are amazing.
 
 ***
 
@@ -14,14 +23,7 @@ I learned a ton about scripting simply by customising [Mathieu Chaptel's amazing
 ![packages folder](https://i.imgur.com/gbNyOmh.png)
 
 
-## What is it?
-The pie menu is a circular toolbar with tools arranged on the outer edge.
 
-To use it, you press a key and the menu appears under your cursor. You can then simply click one of the tools to select it.
-
-As you start using radial menus, you'll soon find that you don't even need to click the tools; just swipe your cursor over the tool you want. The menu will disappear leaving you with the tool you swiped. In no time at all, you're swishing and swiping tools and actions (and even your own scripts), hitting new heights of speed and productivity. 
-
-Anyone who's used radial menus in any program knows just how much this swiping/gesture-based selection eclipses the traditional method of clicking toolbars and menus for every single operation. It's kind of like hunt-and-peck typing vs court-reporting stenography. The speed gains alone are amazing.
 
 ## Shortcut Keys
 You may be a keyboard shortcuts fiend and you may think you're pretty fast and efficient, but like me, you've probably bumped up against the ceiling of how many keyboard shortcuts you can fit on your keyboard, and in your brain, particularly if you jump around to other programs with all their own shortcut keys. 
