@@ -37,15 +37,18 @@ As you start using radial menus, you'll soon find that you don't even need to cl
 3. [AP_PieMenus](https://github.com/35743/HarmonyScripts). These are my customised versions of the PieMenu! There's seven of them so far.
 * On that page, click `Code > Download ZIP`.
 * Unzip into your `/scripts/packages/` directory.
+***
+# Shortcut Keys
+You may be a keyboard shortcuts fiend and you may think you're pretty fast and efficient, but like me, you've probably bumped up against the ceiling of how many keyboard shortcuts you can fit on your keyboard, and in your brain, particularly if you jump around to other programs with all their own shortcut keys. 
+
+By assigning say, the B key, to your "Brushes" pie menu in Harmony, you've condensed a bunch of your painting tool shortcuts into a single key. B now gives you access to eight separate tools and actions, like Repaint Bucket, Paint Behind, Paint Unpainted, Unpaint, Repaint Brush, Eraser, etc. You've now freed up all those tools' keys for other stuff (maybe for more and more and more and more pie menus)!
+
+![Pie menu Shortcuts](https://i.imgur.com/I2QfjzTb.png)
+
 
 # New
 Coming soon: ONION PIE! Key/Breakdown/Inbetween marking, flipping and onionskin. More importantly, looks (a bit) like an onion slice!
 
 ![Onion Pie!!!!!11](https://i.imgur.com/I0nEIqR.png)
 
-
-## Shortcut Keys
-You may be a keyboard shortcuts fiend and you may think you're pretty fast and efficient, but like me, you've probably bumped up against the ceiling of how many keyboard shortcuts you can fit on your keyboard, and in your brain, particularly if you jump around to other programs with all their own shortcut keys. 
-
-By assigning say, the B key, to your "Brushes" pie menu in Harmony, you've condensed a bunch of your painting tool shortcuts into a single key. B now gives you access to eight separate tools and actions, like Repaint Bucket, Paint Behind, Paint Unpainted, Unpaint, Repaint Brush, Eraser, etc. You've now freed up all those tools' keys for other stuff (maybe for more and more and more and more pie menus)!
 
