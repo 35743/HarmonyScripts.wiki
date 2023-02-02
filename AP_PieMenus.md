@@ -36,7 +36,7 @@ As you start using radial menus, you'll soon find that you don't even need to cl
 ![packages folder](https://i.imgur.com/gbNyOmh.png)
 3. [AP_PieMenus](https://github.com/35743/HarmonyScripts). 
     * On that page, click `Code > Download ZIP`.
-    * Unzip into your `/scripts/` directory.
+    * Unzip into your `/scripts/packages/` directory.
 These are my customised versions of the PieMenu! There's seven of them so far.
     * Animation - frequently used animation tools, like onionskin, light table, autokey on/off, scale/translate/rotate, etc
     * Selection - select, Save, undo/redo, delete, cut/copy/paste
