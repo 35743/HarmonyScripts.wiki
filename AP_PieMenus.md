@@ -2,7 +2,7 @@ I learned a ton about scripting simply by customising [Mathieu Chaptel's amazing
 
 ## What is it?
 The Pie Menu is basically a circular toolbar with various tools arranged on the outer edge. 
-Here are the first five I made for my own most frequently used tools.
+Here are the first five I made for my own most frequently used tools. You can install these (see below) and start using them right away.
 
 ![5 originals](https://i.imgur.com/aqm1cj3.jpg)
 
