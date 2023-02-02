@@ -31,11 +31,19 @@ As you start using radial menus, you'll soon find that you don't even need to cl
     * [Download](https://github.com/cfourney/OpenHarmony/releases/) the latest here under Assets (just grab the zip if in doubt). 
     * Unzip it into your `/scripts/` folder. You should now have an openHarmony folder in there. Here's what it looks like on Windows.
 ![openHarmony folder](https://i.imgur.com/s4ANzLj.png)
-2. ScriptsShortcuts is needed if you want to assign a keyboard shortcut to each Pie Menu. By default, your scripts can't have keyboard shortcuts assigned, but this script lets you do it! 
+2. [ScriptsShortcuts](https://github.com/mchaptel/TBScripts) is the next requirement so you can assign a keyboard shortcut to each Pie Menu. By default, your scripts can't have keyboard shortcuts assigned, but this script lets you do it! 
     * The difference with this one is you'll add it to your `/packages/` folder. If you don't already have a `/packages/` folder, you can just create it and unzip. It looks something like this on Windows.
 ![packages folder](https://i.imgur.com/gbNyOmh.png)
+3. [AP_PieMenus] my customised versions of the PieMenu! There's seven of them so far.
+    * Animation - frequently used animation tools, like onionskin, light table, autokey on/off, scale/translate/rotate, etc
+    * Selection - select, Save, undo/redo, delete, cut/copy/paste
+    * Painting - paintbrush, repaint brush, eraser, repaint bucket, paint behind, paint unpainted
+    * Node View - common nodes for scene setup, like peg, camera, composite, enter/exit groups
+    * Effects - my most used effects nodes include: cutter, refract, blur, transparency, turbulent noise, etc
+    * Timeline - frequently used Timeline tools and actions, including playback, exposure and drawings
+    * Onionskin - NEW! Key/Breakdown/Inbetween marking, flipping and onionskin. More importantly, looks like an onion slice!
 
-
+![Onion Pie!!!!!11](https://i.imgur.com/I0nEIqRb.png)
 
 
 ## Shortcut Keys
