@@ -1,8 +1,8 @@
-I learned a ton about scripting simply by customising [Mathieu Chaptel's amazing Pie Menus](https://github.com/mchaptel/TBScripts/tree/master/PieMenu) for my own use. I've always loved radial menus and the sheer efficiency of gesture-based actions and tool selections. When I saw what Mathieu had done, I wanted to immediately incorporate them into my Harmony workflow. Now, since customising them to suit my own needs, I can barely work without them and so offer them here.
+I'm not coder, but I learned a ton about scripting simply by customising [Mathieu Chaptel's amazing Pie Menus](https://github.com/mchaptel/TBScripts/tree/master/PieMenu) for my own use. I've always loved radial menus and the sheer efficiency of gesture-based actions and tool selections. When I saw [what Mathieu had built](https://twitter.com/mathieuchaptel/status/1390744000433463299), I wanted to immediately incorporate it into my Harmony workflow. Now, since customising it and making several of them to suit my own needs, I can barely work without them.
 
 ## What is it?
 The Pie Menu is basically a circular toolbar with various tools arranged on the outer edge. 
-Here are the first five I made for my own most frequently used tools. You can install these (see below) and start using them right away.
+Here are the first five I made for my own most frequently used tools, each one for a different aspect of the program. btw you can install these (see 'Prerequisites' below) and start using them right away if you want to!
 
 ![5 originals](https://i.imgur.com/aqm1cj3.jpg)
 
@@ -11,7 +11,12 @@ Here's my Timeline Pie Menu with Harmony's timeline playback controls as well as
 ![Timeline Pie](https://i.imgur.com/D1ce0ZP.gif)
 
 
-To use it, you press a key and the menu appears under your cursor. You can then simply click one of the tools to select it.
+To use it: 
+* you assign it a shortcut key 
+* press that key 
+    * the menu appears under your cursor 
+* You can then simply click a tool to select it
+* Smile-scream
 
 As you start using radial menus, you'll soon find that you don't even need to click the tools; just swipe your cursor over the tool you want. The menu will disappear leaving you with the tool you swiped. In no time at all, you're swishing and swiping tools and actions (and even your own scripts), hitting new heights of speed and productivity. 
 
