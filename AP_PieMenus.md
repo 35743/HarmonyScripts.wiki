@@ -1,4 +1,8 @@
-I'm no coder, but I learned a ton about scripting simply by customising [Mathieu Chaptel's amazing Pie Menus](https://github.com/mchaptel/TBScripts/tree/master/PieMenu) for my own use. I've always loved radial menus and the sheer efficiency of gesture-based actions and tool selections. When I saw [what Mathieu had built](https://twitter.com/mathieuchaptel/status/1390744000433463299), I wanted to immediately incorporate it into my Harmony workflow. Now, since customising it and making several of them to suit my own needs, I can barely work without them.
+I'm no coder, but I learned a ton about scripting simply by customising [Mathieu Chaptel's amazing Pie Menus](https://github.com/mchaptel/TBScripts/tree/master/PieMenu) for my own use. 
+
+I've always loved radial menus and the sheer efficiency of gesture-based actions and tool selections. Anyone who's used them in other programs knows just how much swipe/gesture-based selection eclipses the traditional method of clicking toolbars and menus for every single operation. It's like hunt-and-peck typing vs court-reporting stenography; the speed gains alone are amazing.
+
+When I saw [what Mathieu had built](https://twitter.com/mathieuchaptel/status/1390744000433463299), I wanted to immediately incorporate it into my Harmony workflow. Now, since customising it and making several of them to suit my own needs, I can barely work without them.
 
 ## What is it?
 The Pie Menu is basically a circular toolbar with various tools arranged on the outer edge. 
@@ -19,8 +23,6 @@ To use it:
 * Smile-scream
 
 As you start using radial menus, you'll soon find that you don't even need to click the tools; just swipe your cursor over the tool you want. The menu will disappear leaving you with the tool you swiped. In no time at all, you're swishing and swiping tools and actions (and even your own scripts), hitting new heights of speed and productivity. 
-
-Anyone who's used radial menus in any program knows just how much this swiping/gesture-based selection eclipses the traditional method of clicking toolbars and menus for every single operation. It's kind of like hunt-and-peck typing vs court-reporting stenography. The speed gains alone are amazing.
 
 ***
 
