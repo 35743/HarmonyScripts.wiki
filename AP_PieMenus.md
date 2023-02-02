@@ -4,9 +4,13 @@ I learned a ton about scripting simply by customising [[https://github.com/mchap
 
 # Pre-requisites
 1. [OpenHarmony](https://github.com/cfourney/OpenHarmony/) is the open-source library on which the Pie Menus and tons of other great tools and plugins are built. You'll need this framework to run the Pie Menus. 
-    * [Download](https://github.com/cfourney/OpenHarmony/releases/) the latest here under Assets (just grab the zip if in doubt). Unzip this into your `/scripts/` folder. You should now have an openHarmony folder.
+    * [Download](https://github.com/cfourney/OpenHarmony/releases/) the latest here under Assets (just grab the zip if in doubt). 
+    * Unzip it into your `/scripts/` folder. You should now have an openHarmony folder in there.
+![openHarmony folder](https://i.imgur.com/s4ANzLj.png)
 2. ScriptsShortcuts is needed if you want to assign a keyboard shortcut to each Pie Menu. By default, your scripts can't have keyboard shortcuts assigned, but this script lets you do it! 
     * The difference with this one is you'll add it to your `/packages/` folder. If you don't already have a `/packages/` folder, you can just create it and unzip.
+![packages folder](https://i.imgur.com/gbNyOmh.png)
+
 
 ## What is it?
 The pie menu is a circular toolbar with tools arranged on the outer edge.
@@ -17,7 +21,7 @@ As you start using radial menus, you'll soon find that you don't even need to cl
 
 Anyone who's used radial menus in any program knows just how much this swiping/gesture-based selection eclipses the traditional method of clicking toolbars and menus for every single operation. It's kind of like hunt-and-peck typing vs court-reporting stenography. The speed gains alone are amazing.
 
-===Shortcut Keys===
+## Shortcut Keys
 You may be a keyboard shortcuts fiend and you may think you're pretty fast and efficient, but like me, you've probably bumped up against the ceiling of how many keyboard shortcuts you can fit on your keyboard, and in your brain, particularly if you jump around to other programs with all their own shortcut keys. 
 
 By assigning say, the B key, to your "Brushes" pie menu in Harmony, you've condensed a bunch of your painting tool shortcuts into a single key. B now gives you access to eight separate tools and actions, like Repaint Bucket, Paint Behind, Paint Unpainted, Unpaint, Repaint Brush, Eraser, etc. You've now freed up all those tools' keys for other stuff (maybe for more and more and more and more pie menus)!
