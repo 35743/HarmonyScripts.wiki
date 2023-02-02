@@ -2,8 +2,11 @@ I learned a ton about scripting simply by customising [Mathieu Chaptel's amazing
 
 ## What is it?
 The Pie Menu is basically a circular toolbar with tools arranged on the outer edge. Here's my Timeline Pie Menu with Harmony's timeline playback controls as well as extending exposure, clear-and-pull exposure and adding/duplicating drawings.
+
 ![Timeline Pie](https://i.imgur.com/D1ce0ZP.gif)
-![5 originals](https://i.imgur.com/4syX8ru.jpg)
+
+Here are 5 others:
+![5 originals](https://i.imgur.com/aqm1cj3.jpg)
 
 To use it, you press a key and the menu appears under your cursor. You can then simply click one of the tools to select it.
 
