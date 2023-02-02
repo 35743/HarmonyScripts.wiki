@@ -43,7 +43,7 @@ You may be a keyboard shortcuts fiend and you may think you're pretty fast and e
 
 By assigning say, the B key, to your "Brushes" pie menu in Harmony, you've condensed a bunch of your painting tool shortcuts into a single key. B now gives you access to eight separate tools and actions, like Repaint Bucket, Paint Behind, Paint Unpainted, Unpaint, Repaint Brush, Eraser, etc. You've now freed up all those tools' keys for other stuff (maybe for more and more and more and more pie menus)!
 
-![Pie menu Shortcuts](https://i.imgur.com/I2QfjzTb.png)
+![Pie menu Shortcuts](https://i.imgur.com/I2QfjzT.png)
 
 
 # New
