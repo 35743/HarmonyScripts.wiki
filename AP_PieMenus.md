@@ -15,9 +15,10 @@ Here's my Timeline Pie Menu with Harmony's timeline playback controls as well as
 ![Timeline Pie](https://i.imgur.com/D1ce0ZP.gif)
 
 
-To use it: 
-* you assign it a shortcut key 
-* press that key 
+## To use it:
+* Install it (see Prerequisites, below) 
+* Assign it a shortcut key 
+* Press that key 
     * the menu appears under your cursor 
 * You can then simply click a tool to select it
 * Smile-scream
