@@ -38,8 +38,9 @@ As you start using radial menus, you'll soon find that you don't even need to cl
 * On that page, click `Code > Download ZIP`.
 * Unzip into your `/scripts/packages/` directory.
 
+# New
+Coming soon: ONION PIE! Key/Breakdown/Inbetween marking, flipping and onionskin. More importantly, looks (a bit) like an onion slice!
 
-ONION - NEW! Key/Breakdown/Inbetween marking, flipping and onionskin. More importantly, looks like an onion slice!
 ![Onion Pie!!!!!11](https://i.imgur.com/I0nEIqR.png)
 
 
