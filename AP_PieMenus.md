@@ -28,7 +28,7 @@ As you start using radial menus, you'll soon find that you don't even need to cl
 ***
 
 # Prerequisites
-1. [OpenHarmony](https://github.com/cfourney/OpenHarmony/) is the open-source library on which the Pie Menus and tons of other great tools and plugins are built. You'll need this framework to run the Pie Menus. 
+1. [OpenHarmony](https://github.com/cfourney/OpenHarmony/) is the open-source library on which the Pie Menus and tons of other great tools and plugins are built. You'll need this library to run the Pie Menus. 
     * [Download](https://github.com/cfourney/OpenHarmony/releases/) the latest here under Assets (just grab the zip if in doubt). 
     * Unzip it into your `/scripts/` folder. You should now have an openHarmony folder in there. Here's what it looks like on Windows.
 ![openHarmony folder](https://i.imgur.com/s4ANzLj.png)
