@@ -1,12 +1,15 @@
 I learned a ton about scripting simply by customising [Mathieu Chaptel's amazing Pie Menus](https://github.com/mchaptel/TBScripts/tree/master/PieMenu) for my own use. I've always loved radial menus and the sheer efficiency of gesture-based actions and tool selections. When I saw what Mathieu had done, I wanted to immediately incorporate them into my Harmony workflow. Now, since customising them to suit my own needs, I can barely work without them and so offer them here.
 
 ## What is it?
-The Pie Menu is basically a circular toolbar with tools arranged on the outer edge. Here's my Timeline Pie Menu with Harmony's timeline playback controls as well as extending exposure, clear-and-pull exposure and adding/duplicating drawings.
+The Pie Menu is basically a circular toolbar with various tools arranged on the outer edge. 
+Here are the first five I made for my own most frequently used tools.
+
+![5 originals](https://i.imgur.com/aqm1cj3.jpg)
+
+Here's my Timeline Pie Menu with Harmony's timeline playback controls as well as extending exposure, clear-and-pull exposure and adding/duplicating drawings.
 
 ![Timeline Pie](https://i.imgur.com/D1ce0ZP.gif)
 
-Here are 5 others:
-![5 originals](https://i.imgur.com/aqm1cj3.jpg)
 
 To use it, you press a key and the menu appears under your cursor. You can then simply click one of the tools to select it.
 
