@@ -5,10 +5,10 @@ I learned a ton about scripting simply by customising [[https://github.com/mchap
 # Pre-requisites
 1. [OpenHarmony](https://github.com/cfourney/OpenHarmony/) is the open-source library on which the Pie Menus and tons of other great tools and plugins are built. You'll need this framework to run the Pie Menus. 
     * [Download](https://github.com/cfourney/OpenHarmony/releases/) the latest here under Assets (just grab the zip if in doubt). 
-    * Unzip it into your `/scripts/` folder. You should now have an openHarmony folder in there.
+    * Unzip it into your `/scripts/` folder. You should now have an openHarmony folder in there. Here's what it looks like on Windows.
 ![openHarmony folder](https://i.imgur.com/s4ANzLj.png)
 2. ScriptsShortcuts is needed if you want to assign a keyboard shortcut to each Pie Menu. By default, your scripts can't have keyboard shortcuts assigned, but this script lets you do it! 
-    * The difference with this one is you'll add it to your `/packages/` folder. If you don't already have a `/packages/` folder, you can just create it and unzip.
+    * The difference with this one is you'll add it to your `/packages/` folder. If you don't already have a `/packages/` folder, you can just create it and unzip. It looks something like this on Windows.
 ![packages folder](https://i.imgur.com/gbNyOmh.png)
 
 
