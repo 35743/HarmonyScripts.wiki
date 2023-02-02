@@ -34,7 +34,7 @@ As you start using radial menus, you'll soon find that you don't even need to cl
 2. [ScriptsShortcuts](https://github.com/mchaptel/TBScripts) is the next requirement so you can assign a keyboard shortcut to each Pie Menu. By default, your scripts can't have keyboard shortcuts assigned, but this script lets you do it! 
     * The difference with this one is you'll add it to your `/packages/` folder. If you don't already have a `/packages/` folder, you can just create it and unzip. It looks something like this on Windows.
 ![packages folder](https://i.imgur.com/gbNyOmh.png)
-3. [AP_PieMenus] my customised versions of the PieMenu! There's seven of them so far.
+3. [AP_PieMenus](https://github.com/35743/HarmonyScripts). Click Code > Download ZIP. These are my customised versions of the PieMenu! There's seven of them so far.
     * Animation - frequently used animation tools, like onionskin, light table, autokey on/off, scale/translate/rotate, etc
     * Selection - select, Save, undo/redo, delete, cut/copy/paste
     * Painting - paintbrush, repaint brush, eraser, repaint bucket, paint behind, paint unpainted
