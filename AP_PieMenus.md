@@ -38,14 +38,14 @@ As you start using radial menus, you'll soon find that you don't even need to cl
     * On that page, click `Code > Download ZIP`.
     * Unzip into your `/scripts/packages/` directory.
 
-    These are my customised versions of the PieMenu! There's seven of them so far.
-    ** Animation - frequently used animation tools, like onionskin, light table, autokey on/off, scale/translate/rotate, etc
-    ** Selection - select, Save, undo/redo, delete, cut/copy/paste
-    ** Painting - paintbrush, repaint brush, eraser, repaint bucket, paint behind, paint unpainted
-    ** Node View - common nodes for scene setup, like peg, camera, composite, enter/exit groups
-    ** Effects - my most used effects nodes include: cutter, refract, blur, transparency, turbulent noise, etc
-    ** Timeline - frequently used Timeline tools and actions, including playback, exposure and drawings
-    ** Onionskin - NEW! Key/Breakdown/Inbetween marking, flipping and onionskin. More importantly, looks like an onion slice!
+These are my customised versions of the PieMenu! There's seven of them so far.
+    * Animation - frequently used animation tools, like onionskin, light table, autokey on/off, scale/translate/rotate, etc
+    * Selection - select, Save, undo/redo, delete, cut/copy/paste
+    * Painting - paintbrush, repaint brush, eraser, repaint bucket, paint behind, paint unpainted
+    * Node View - common nodes for scene setup, like peg, camera, composite, enter/exit groups
+    * Effects - my most used effects nodes include: cutter, refract, blur, transparency, turbulent noise, etc
+    * Timeline - frequently used Timeline tools and actions, including playback, exposure and drawings
+    * Onionskin - NEW! Key/Breakdown/Inbetween marking, flipping and onionskin. More importantly, looks like an onion slice!
 
 ![Onion Pie!!!!!11](https://i.imgur.com/I0nEIqR.png)
 
