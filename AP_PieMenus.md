@@ -1,4 +1,4 @@
-I'm no coder, but I learned a ton about scripting simply by customising [Mathieu Chaptel's amazing Pie Menus](https://github.com/mchaptel/TBScripts/tree/master/PieMenu) for my own use. 
+I'm no coder, but I learned a ton about scripting simply by customising [Mathieu Chaptel's amazing Pie Menus](https://github.com/mchaptel/TBScripts) for my own use. 
 
 I've always loved radial menus and the sheer efficiency of gesture-based actions and tool selections. Anyone who's used them in other programs knows just how much swipe/gesture-based selection eclipses the traditional method of clicking toolbars and menus for every single operation. It's like hunt-and-peck typing vs court-reporting stenography; the speed gains alone are amazing.
 
