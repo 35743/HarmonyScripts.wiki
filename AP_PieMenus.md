@@ -2,14 +2,11 @@
 I learned a ton about scripting simply by customising [[https://github.com/mchaptel/TBScripts/tree/master/PieMenu|Mathieu Chaptel's amazing Pie Menus]] for my own use. I've always loved radial menus and the sheer efficiency of gesture-based actions and tool selections. When I saw what Mathieu had done, I wanted to immediately incorporate them into my Harmony workflow. Now, since customising them to suit my own needs, I can barely work without them and so offer them here.
 
 ===Pre-requisites===
-*[[https://github.com/cfourney/OpenHarmony/|OpenHarmony]] is the open-source library on which the Pie Menus and tons of other great tools and plugins are built. You'll need this framework to run the Pie Menus.
-**[[https://github.com/cfourney/OpenHarmony/releases/|Download the latest here]] under Assets (just grab the zip if in doubt).
+*[OpenHarmony](https://github.com/cfourney/OpenHarmony/) is the open-source library on which the Pie Menus and tons of other great tools and plugins are built. You'll need this framework to run the Pie Menus.
+**[Download](https://github.com/cfourney/OpenHarmony/releases/) the latest here under Assets (just grab the zip if in doubt).
 **Unzip this into your `/scripts/` folder. You should now have an openHarmony folder.
 *[[|ScriptsShortcuts]] is needed if you want to assign a keyboard shortcut to each Pie Menu. By default, your scripts can't have keyboard shortcuts assigned, but this script lets you do it! 
 **The difference with this one is you'll add it to your `/packages/` folder. If you don't already have a `/packages/` folder, you can just create it and unzip.
-
-
-
 
 ===What is it?===
 The pie menu is a circular toolbar with tools arranged on the outer edge.
@@ -25,7 +22,3 @@ You may be a keyboard shortcuts fiend and you may think you're pretty fast and e
 
 By assigning say, the B key, to your "Brushes" pie menu in Harmony, you've condensed a bunch of your painting tool shortcuts into a single key. B now gives you access to eight separate tools and actions, like Repaint Bucket, Paint Behind, Paint Unpainted, Unpaint, Repaint Brush, Eraser, etc. You've now freed up all those tools' keys for other stuff (maybe for more and more and more and more pie menus)!
 
-
-
-===Requirements===
-You first need to add a couple of other extensions, in order for AP_PieMenus to work.
